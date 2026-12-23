@@ -1,4 +1,4 @@
-<p align="center"><img src="gorseller/05-baslik.svg" alt="⚡ Güç Elektroniği ve Sürücüler · 15 keyword" width="100%"></p>
+<p align="center"><img src="gorseller/05-baslik.svg" alt="⚡ Güç Elektroniği ve Sürücüler · 26 keyword" width="100%"></p>
 
 <p align="center"><a href="04_Kontrol_ve_Sistem_Tasarimi.md"><img src="gorseller/05-onceki.svg" alt="Önceki: Kontrol ve Sistem Tasarımı" width="33%" align="top"></a><a href="README.md"><img src="gorseller/tum-gruplar.svg" alt="Tüm gruplar" width="33%" align="top"></a><a href="06_Guc_Dagitimi_ve_Devre.md"><img src="gorseller/05-sonraki.svg" alt="Sonraki: Güç Dağıtımı ve Devre" width="33%" align="top"></a></p>
 
@@ -22,5 +22,16 @@
 13. Aktif-LOW - aktif-HIGH giriş
 14. Jumper
 15. Pull-up - pull-down dirençleri
+16. P-MOS - N-MOS
+17. Dead time
+18. Tamamlayıcı çıkışlar (Complementary outputs)
+19. Servo motor
+20. Solenoid
+21. SMPS (Switched-Mode Power Supply)
+22. Aktüatör
+23. Endüktif yük
+24. Optokuplör
+25. Opto-izolasyon
+26. Motor kontrolü
 
 </details>

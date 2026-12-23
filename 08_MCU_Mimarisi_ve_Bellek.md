@@ -1,4 +1,4 @@
-<p align="center"><img src="gorseller/08-baslik.svg" alt="🧠 MCU Mimarisi ve Bellek · 34 keyword" width="100%"></p>
+<p align="center"><img src="gorseller/08-baslik.svg" alt="🧠 MCU Mimarisi ve Bellek · 58 keyword" width="100%"></p>
 
 <p align="center"><a href="07_Pnomatik_ve_Valfler.md"><img src="gorseller/08-onceki.svg" alt="Önceki: Pnömatik ve Valfler" width="33%" align="top"></a><a href="README.md"><img src="gorseller/tum-gruplar.svg" alt="Tüm gruplar" width="33%" align="top"></a><a href="09_STM32_Cevre_Birimleri.md"><img src="gorseller/08-sonraki.svg" alt="Sonraki: STM32 Çevre Birimleri" width="33%" align="top"></a></p>
 
@@ -41,5 +41,29 @@
 32. Option Bytes
 33. POR - PDR (Power-On / Power-Down Reset)
 34. PVD (Programmable Voltage Detector)
+35. MPU (Microprocessor Unit)
+36. ARM Cortex-M
+37. TrustZone
+38. SRAM (Static RAM)
+39. Memory map
+40. Heap
+41. Bellek bölümleri (.text - .rodata - .data - .bss)
+42. Linker script
+43. Startup code
+44. Reset handler
+45. Secure boot
+46. Clock tree
+47. RC osilatör
+48. MSI (Multi-Speed Internal)
+49. VCO (Voltage-Controlled Oscillator)
+50. MCO (Microcontroller Clock Output)
+51. SYSCLK (System Clock)
+52. HCLK (AHB Clock)
+53. Flash latency
+54. Vector table
+55. Map dosyası (.map)
+56. Firmware
+57. AVR
+58. ESP32
 
 </details>
